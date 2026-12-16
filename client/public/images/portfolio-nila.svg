@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#EAF4FB"/>
+  <rect x="64" y="48" width="672" height="354" rx="20" fill="#FFFFFF" stroke="#E3E8F3" stroke-width="2"/>
+  <rect x="104" y="108" width="180" height="26" rx="13" fill="#EAF4FB"/>
+  <text x="194" y="125" font-family="sans-serif" font-size="12" font-weight="700" fill="#0E8FD0" text-anchor="middle">SHOPIFY ECOMMERCE</text>
+  <text x="104" y="182" font-family="sans-serif" font-size="32" font-weight="800" fill="#14123A">Nila Organics Store</text>
+  <text x="104" y="216" font-family="sans-serif" font-size="16" fill="#5B5F7A">Mobile-First Checkout + WhatsApp Order Sync</text>
+  <rect x="104" y="264" width="260" height="84" rx="16" fill="#2B1A78"/>
+  <text x="130" y="300" font-family="sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">UPI &amp; Card Checkout Ready</text>
+  <text x="130" y="326" font-family="sans-serif" font-size="13" fill="#CBD5E1">GST Invoicing + Abandoned Cart Recovery</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#F7F9FD"/>
+  <rect x="64" y="48" width="672" height="354" rx="20" fill="#FFFFFF" stroke="#E3E8F3" stroke-width="2"/>
+  <rect x="104" y="108" width="190" height="26" rx="13" fill="#EAF4FB"/>
+  <text x="199" y="125" font-family="sans-serif" font-size="12" font-weight="700" fill="#2B1A78" text-anchor="middle">B2B MANUFACTURING</text>
+  <text x="104" y="182" font-family="sans-serif" font-size="30" font-weight="800" fill="#14123A">Vetri Industrial</text>
+  <text x="104" y="216" font-family="sans-serif" font-size="16" fill="#5B5F7A">React Product Catalogue &amp; Industrial SEO</text>
+  <rect x="104" y="264" width="180" height="86" rx="14" fill="#F7F9FD" stroke="#E3E8F3"/>
+  <rect x="304" y="264" width="180" height="86" rx="14" fill="#F7F9FD" stroke="#E3E8F3"/>
+  <rect x="504" y="264" width="180" height="86" rx="14" fill="#EAF4FB" stroke="#0E8FD0"/>
+  <text x="194" y="302" font-family="sans-serif" font-size="22" font-weight="800" fill="#1B4DA1" text-anchor="middle">2.1x</text>
+  <text x="194" y="328" font-family="sans-serif" font-size="12" fill="#5B5F7A" text-anchor="middle">Monthly RFQs</text>
+  <text x="394" y="302" font-family="sans-serif" font-size="22" font-weight="800" fill="#1B4DA1" text-anchor="middle">98</text>
+  <text x="394" y="328" font-family="sans-serif" font-size="12" fill="#5B5F7A" text-anchor="middle">Lighthouse Perf</text>
+  <text x="594" y="302" font-family="sans-serif" font-size="22" font-weight="800" fill="#2B1A78" text-anchor="middle">Top 3</text>
+  <text x="594" y="328" font-family="sans-serif" font-size="12" fill="#5B5F7A" text-anchor="middle">Chennai B2B Maps</text>
+</svg>

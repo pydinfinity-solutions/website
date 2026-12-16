@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="p6bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B5CF0"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p6bg)"/>
+  <rect x="110" y="80" width="580" height="440" rx="28" fill="#FFFFFF"/>
+  <rect x="150" y="122" width="230" height="356" rx="24" fill="#0F172A"/>
+  <rect x="172" y="154" width="186" height="106" rx="14" fill="#3B82F6"/>
+  <text x="265" y="214" font-family="sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">14:21</text>
+  <rect x="172" y="280" width="186" height="72" rx="14" fill="#1E293B"/>
+  <rect x="172" y="368" width="186" height="72" rx="14" fill="#10B981"/>
+  <text x="265" y="410" font-family="sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">WhatsApp Synced</text>
+  <rect x="412" y="132" width="238" height="160" rx="18" fill="#FEF3C7"/>
+  <text x="436" y="178" font-family="sans-serif" font-size="14" font-weight="700" fill="#B45309">WORKFLOW AUTOMATION</text>
+  <text x="436" y="218" font-family="sans-serif" font-size="24" font-weight="800" fill="#0F172A">Kovai Realty CRM</text>
+  <text x="436" y="248" font-family="sans-serif" font-size="14" fill="#475569">Lead Routing in 4 Seconds</text>
+  <rect x="412" y="314" width="238" height="160" rx="18" fill="#E0F2FE"/>
+  <path d="M442 428 L492 384 L542 402 L614 342" fill="none" stroke="#0B5CF0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

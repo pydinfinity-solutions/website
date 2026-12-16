@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pydinfinity Solutions LLP | Digital Marketing & IT Company in Chennai</title>
+    <meta
+      name="description"
+      content="Pydinfinity Solutions LLP (PYD) in Mogappair, Chennai builds high-converting websites, local SEO, Google & Meta Ads, CRM workflow automation, and brand identities."
+    />
+    <meta name="theme-color" content="#2B1A78" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/images/pyd-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    />
+    <style>
+    #pyd-loader{position:fixed;top:0;left:0;width:100%;height:100vh;height:100dvh;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3vmin,24px);padding:16px;box-sizing:border-box;overflow:hidden;background:#fff;transition:opacity .5s,visibility .5s}
+    #pyd-loader.done{opacity:0;visibility:hidden}
+    #pyd-loader img{display:block;width:clamp(90px,28vmin,160px);height:auto;aspect-ratio:1/1;object-fit:contain;max-width:100%}
+    #pyd-loader svg{display:block;width:calc(clamp(90px,28vmin,160px) * .45);height:auto;aspect-ratio:2/1;fill:none;stroke-width:3;stroke-linecap:round;flex-shrink:0}
+    #pyd-loader .base{stroke:#e3e7f2}
+    #pyd-loader .run{stroke:#0a86cc;stroke-dasharray:30 70;animation:pyd-run 1.2s linear infinite}
+    @keyframes pyd-run{to{stroke-dashoffset:-100}}
+    @media (prefers-reduced-motion:reduce){#pyd-loader .run{animation:none}}
+    </style>
+    <noscript><style>#pyd-loader{display:none}</style></noscript>
+  </head>
+  <body>
+    <!-- PYD preloader: start -->
+    <div id="pyd-loader" role="status" aria-label="Loading">
+      <img src="/images/pyd-logo.png" alt="PYD" width="160" height="160">
+      <svg viewBox="0 0 60 30" aria-hidden="true">
+        <path class="base" d="M30 15C23 4 4 3 4 15S23 26 30 15S56 3 56 15S37 26 30 15Z"/>
+        <path class="run" pathLength="100" d="M30 15C23 4 4 3 4 15S23 26 30 15S56 3 56 15S37 26 30 15Z"/>
+      </svg>
+    </div>
+    <script>
+    (function(){
+      var el=document.getElementById('pyd-loader'),start=Date.now(),ended=false;
+      if(!el)return;
+      function finish(){
+        if(ended)return; ended=true;
+        setTimeout(function(){el.classList.add('done');setTimeout(function(){el.remove();},600);},Math.max(0,1000-(Date.now()-start)));
+      }
+      if(document.readyState==='complete')finish(); else window.addEventListener('load',finish);
+      setTimeout(finish,7000);
+    })();
+    </script>
+    <!-- PYD preloader: end -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

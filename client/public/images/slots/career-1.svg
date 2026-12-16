@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480">
+  <defs>
+    <linearGradient id="c1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B5CF0"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#c1bg)"/>
+  <rect x="70" y="64" width="580" height="352" rx="22" fill="#0F172A"/>
+  <rect x="96" y="96" width="528" height="32" rx="10" fill="#1E293B"/>
+  <circle cx="118" cy="112" r="5" fill="#FB7185"/>
+  <circle cx="136" cy="112" r="5" fill="#FACC15"/>
+  <circle cx="154" cy="112" r="5" fill="#4ADE80"/>
+  <rect x="96" y="152" width="220" height="16" rx="8" fill="#38BDF8"/>
+  <rect x="96" y="184" width="340" height="14" rx="7" fill="#4ADE80"/>
+  <rect x="128" y="214" width="290" height="14" rx="7" fill="#A78BFA"/>
+  <rect x="128" y="244" width="380" height="14" rx="7" fill="#FBBF24"/>
+  <rect x="96" y="274" width="180" height="14" rx="7" fill="#38BDF8"/>
+  <rect x="96" y="316" width="160" height="46" rx="12" fill="#0B5CF0"/>
+  <text x="176" y="344" font-family="sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">React + Node.js</text>
+</svg>

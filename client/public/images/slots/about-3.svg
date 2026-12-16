@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <defs>
+    <linearGradient id="ab3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0B5CF0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#ab3)"/>
+  <rect x="48" y="46" width="504" height="268" rx="22" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="82" y="84" width="130" height="186" rx="14" fill="#EEF2FF"/>
+  <rect x="234" y="84" width="130" height="186" rx="14" fill="#ECFDF5"/>
+  <rect x="386" y="84" width="130" height="186" rx="14" fill="#FEF3C7"/>
+  <circle cx="147" cy="148" r="28" fill="#4F46E5"/>
+  <circle cx="299" cy="148" r="28" fill="#10B981"/>
+  <circle cx="451" cy="148" r="28" fill="#F59E0B"/>
+  <text x="147" y="216" font-family="sans-serif" font-size="14" font-weight="800" fill="#1E293B" text-anchor="middle">Strategy</text>
+  <text x="299" y="216" font-family="sans-serif" font-size="14" font-weight="800" fill="#1E293B" text-anchor="middle">Engineering</text>
+  <text x="451" y="216" font-family="sans-serif" font-size="14" font-weight="800" fill="#1E293B" text-anchor="middle">Growth</text>
+</svg>

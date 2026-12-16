@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" width="1440" height="480">
+  <defs>
+    <linearGradient id="cbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04102E"/>
+      <stop offset="55%" stop-color="#0B3B8C"/>
+      <stop offset="100%" stop-color="#0E8FD0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="480" fill="url(#cbGrad)"/>
+  <circle cx="1180" cy="140" r="240" fill="#38BDF8" fill-opacity="0.16"/>
+  <circle cx="240" cy="390" r="210" fill="#6366F1" fill-opacity="0.22"/>
+  <rect x="920" y="88" width="390" height="270" rx="24" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <circle cx="1015" cy="185" r="44" fill="#FDBA74"/>
+  <path d="M950 320 C950 245 1080 245 1080 320Z" fill="#38BDF8"/>
+  <rect x="1100" y="150" width="175" height="115" rx="14" fill="#0F172A" fill-opacity="0.65" stroke="#60A5FA"/>
+  <circle cx="1135" cy="188" r="12" fill="#22C55E"/>
+  <rect x="1158" y="180" width="94" height="12" rx="6" fill="#E2E8F0"/>
+  <rect x="1125" y="216" width="128" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="1125" y="236" width="90" height="10" rx="5" fill="#60A5FA"/>
+</svg>

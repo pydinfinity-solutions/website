@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="p2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#0B5CF0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p2bg)"/>
+  <rect x="85" y="95" width="630" height="390" rx="22" fill="#FFFFFF"/>
+  <rect x="85" y="95" width="630" height="48" rx="22" fill="#0F172A"/>
+  <circle cx="122" cy="119" r="7" fill="#FB7185"/>
+  <circle cx="146" cy="119" r="7" fill="#FACC15"/>
+  <circle cx="170" cy="119" r="7" fill="#4ADE80"/>
+  <rect x="125" y="175" width="270" height="24" rx="8" fill="#0B5CF0"/>
+  <rect x="125" y="216" width="220" height="14" rx="7" fill="#64748B"/>
+  <rect x="125" y="242" width="250" height="14" rx="7" fill="#94A3B8"/>
+  <rect x="125" y="286" width="160" height="44" rx="22" fill="#10B981"/>
+  <rect x="440" y="170" width="235" height="275" rx="18" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <path d="M558 215 L622 242 V302 C622 346 593 382 558 398 C523 382 494 346 494 302 V242 L558 215 Z" fill="#4F46E5"/>
+  <path d="m536 302 15 15 32-32" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="40" y="485" width="720" height="28" rx="14" fill="#CBD5E1"/>
+</svg>

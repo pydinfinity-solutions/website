@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" width="600" height="640">
+  <defs>
+    <linearGradient id="ab1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="640" fill="url(#ab1)"/>
+  <rect x="55" y="70" width="490" height="320" rx="24" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="90" y="106" width="160" height="24" rx="12" fill="#DBEAFE"/>
+  <text x="170" y="123" font-family="sans-serif" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">DESIGN SPRINT</text>
+  <rect x="90" y="152" width="420" height="196" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="118" y="182" width="110" height="135" rx="12" fill="#FEF08A"/>
+  <rect x="246" y="182" width="110" height="135" rx="12" fill="#BBF7D0"/>
+  <rect x="374" y="182" width="110" height="135" rx="12" fill="#FBCFE8"/>
+  <circle cx="195" cy="495" r="56" fill="#FDBA74"/>
+  <path d="M105 640 C105 552 285 552 285 640Z" fill="#F97316"/>
+  <circle cx="405" cy="495" r="56" fill="#FDE68A"/>
+  <path d="M315 640 C315 552 495 552 495 640Z" fill="#10B981"/>
+</svg>

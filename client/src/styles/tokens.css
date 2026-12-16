@@ -1,0 +1,38 @@
+:root {
+  /* Core UI/UX PDF Palette */
+  --navy-950: #03091D;
+  --navy-900: #081233;
+  --navy-800: #0F1C47;
+  --blue-600: #0B5CF0;
+  --blue-700: #0848C2;
+  --blue-500: #2563EB;
+  --blue-50: #EAF2FF;
+
+  /* Neutrals */
+  --ink: #0B1226;
+  --muted: #5A647D;
+  --slate-300: #CBD5E1;
+  --slate-400: #94A3B8;
+  --surface: #FFFFFF;
+  --bg: #F6F9FE;
+  --card-soft: #F8FAFF;
+  --line: #E2E8F4;
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+  --shadow-card: 0 12px 32px rgba(3, 9, 29, 0.08);
+  --shadow-float: 0 22px 54px rgba(3, 9, 29, 0.14);
+
+  /* Layout */
+  --container-max: 1180px;
+  --gutter: 24px;
+  --navbar-height: 86px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

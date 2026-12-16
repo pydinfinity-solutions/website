@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" width="900" height="760">
+  <defs>
+    <linearGradient id="bgHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B5CF0"/>
+      <stop offset="50%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="shirt1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="shirt2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="760" fill="url(#bgHero)"/>
+  <circle cx="760" cy="140" r="180" fill="#38BDF8" fill-opacity="0.22"/>
+  <circle cx="150" cy="640" r="210" fill="#818CF8" fill-opacity="0.24"/>
+  <!-- Modern office window & glass desk -->
+  <rect x="90" y="90" width="720" height="460" rx="28" fill="#0F172A" fill-opacity="0.35" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Large collaboration screen -->
+  <rect x="145" y="135" width="440" height="295" rx="20" fill="url(#screenGlow)"/>
+  <rect x="145" y="135" width="440" height="42" rx="20" fill="#0B5CF0"/>
+  <circle cx="176" cy="156" r="6" fill="#FDE047"/>
+  <circle cx="198" cy="156" r="6" fill="#4ADE80"/>
+  <circle cx="220" cy="156" r="6" fill="#FB7185"/>
+  <!-- Analytics charts on screen -->
+  <rect x="172" y="200" width="175" height="92" rx="12" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <path d="M188 268 L224 242 L262 252 L305 218 L332 224" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="305" cy="218" r="6" fill="#0B5CF0"/>
+  <rect x="364" y="200" width="194" height="92" rx="12" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <rect x="384" y="220" width="90" height="14" rx="7" fill="#0B5CF0"/>
+  <rect x="384" y="244" width="146" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="384" y="264" width="112" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="172" y="310" width="386" height="92" rx="12" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <rect x="194" y="334" width="60" height="44" rx="8" fill="#F59E0B"/>
+  <rect x="272" y="334" width="60" height="44" rx="8" fill="#10B981"/>
+  <rect x="350" y="334" width="60" height="44" rx="8" fill="#0B5CF0"/>
+  <rect x="428" y="334" width="108" height="44" rx="8" fill="#EC4899"/>
+  <!-- Team strategists in foreground (full colour RGB) -->
+  <circle cx="675" cy="265" r="56" fill="#FDBA74"/>
+  <path d="M624 252 C624 206 726 206 726 252 C704 232 646 232 624 252Z" fill="#1E293B"/>
+  <path d="M578 520 C578 390 772 390 772 520 Z" fill="url(#shirt1)"/>
+  <circle cx="290" cy="485" r="46" fill="#FDE68A"/>
+  <path d="M248 474 C248 435 332 435 332 474Z" fill="#0F172A"/>
+  <path d="M206 675 C206 565 374 565 374 675 Z" fill="url(#shirt2)"/>
+  <!-- Floating badge -->
+  <rect x="520" y="545" width="300" height="120" rx="22" fill="#FFFFFF" fill-opacity="0.96"/>
+  <circle cx="574" cy="605" r="28" fill="#DCFCE7"/>
+  <path d="m562 605 8 8 16-16" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="618" y="596" font-family="sans-serif" font-size="22" font-weight="800" fill="#0F172A">+240% Growth</text>
+  <text x="618" y="626" font-family="sans-serif" font-size="15" font-weight="600" fill="#475569">SEO · Web · Automation</text>
+</svg>

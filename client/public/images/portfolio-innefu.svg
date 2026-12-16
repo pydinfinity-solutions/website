@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bgInnefu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14123A"/>
+      <stop offset="100%" stop-color="#2B1A78"/>
+    </linearGradient>
+    <linearGradient id="accInnefu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E8FD0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgInnefu)"/>
+  <rect x="64" y="48" width="672" height="354" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="104" y="114" width="160" height="28" rx="14" fill="#0E8FD0" fill-opacity="0.22"/>
+  <text x="184" y="133" font-family="sans-serif" font-size="12" font-weight="700" fill="#7DD3FC" text-anchor="middle">CYBERSECURITY</text>
+  <text x="104" y="188" font-family="sans-serif" font-size="36" font-weight="800" fill="#FFFFFF">Innefu Labs</text>
+  <text x="104" y="222" font-family="sans-serif" font-size="16" fill="#CBD5E1">Enterprise WordPress Platform &amp; Demo Capture</text>
+  <rect x="104" y="262" width="175" height="44" rx="22" fill="url(#accInnefu)"/>
+  <text x="191" y="289" font-family="sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Request Demo</text>
+  <path d="M585 130 L660 162 V232 C660 282 626 324 585 342 C544 324 510 282 510 232 V162 L585 130 Z" fill="#0E8FD0" fill-opacity="0.2" stroke="#38BDF8" stroke-width="4"/>
+  <path d="M558 232 L578 252 L616 212" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

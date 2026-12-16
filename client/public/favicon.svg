@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="PYD Logo">
+  <defs>
+    <linearGradient id="pydRing" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E8FD0" />
+      <stop offset="55%" stop-color="#1B4DA1" />
+      <stop offset="100%" stop-color="#2B1A78" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" fill="#FFFFFF" stroke="url(#pydRing)" stroke-width="5.5" />
+  <path d="M22 43h19c8 0 13 4.5 13 11s-5 11-13 11h-9v12H22V43zm10 8v7h8c2.8 0 4.6-1.4 4.6-3.5S42.8 51 40 51h-8z" fill="#2B1A78" />
+  <path d="M47 43h10.5l6 10.5L70.5 43H81l-12.5 19v15H58.5V62L47 43z" fill="#0E8FD0" />
+  <path d="M77 43h13c11 0 18 7 18 17s-7 17-18 17H77V43zm10 8.5v17h3.2c5.2 0 8.3-3.4 8.3-8.5s-3.1-8.5-8.3-8.5H87z" fill="#9B9B9B" />
+</svg>
